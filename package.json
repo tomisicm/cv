@@ -16,18 +16,18 @@
     "og": "node scripts/generate-og.mjs"
   },
   "dependencies": {
-    "next": "^16.4.5",
+    "next": "^16.4.6",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.5",
     "@types/node": "^24.19.2",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "pdf-lib": "^1.17.1",
     "pdfjs-dist": "^6.5.438",
-    "puppeteer": "^25.16.0",
+    "puppeteer": "^25.19.0",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2"
   }
